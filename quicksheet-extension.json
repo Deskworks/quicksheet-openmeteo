@@ -1,0 +1,12 @@
+{
+  "name": "openmeteo",
+  "displayName": "Open-Meteo Weather",
+  "version": "1.0.0",
+  "description": "Live weather forecasts via Open-Meteo (free, no API key). Shows temperature, conditions, wind, humidity, and precipitation.",
+  "author": "Deskworks",
+  "entry": "dotnet run --project quicksheet-openmeteo.csproj",
+  "prefixes": ["weather:"],
+  "width": 2,
+  "height": 5,
+  "repository": "https://github.com/Deskworks/quicksheet-openmeteo"
+}
